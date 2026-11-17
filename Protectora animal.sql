@@ -1,4 +1,5 @@
 # Christian Castillo Díaz
+drop database PROTECCION_ANIMAL;
 create database if not exists PROTECCION_ANIMAL;
 use PROTECCION_ANIMAL;
 # Christian Castillo Díaz

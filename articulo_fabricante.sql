@@ -15,11 +15,11 @@ create table ARTICULOS (
     constraint articulos_fk foreign key (Fabricante) references FABRICANTES(Codigo)
 );
 
-insert into FABRICANTES values 
-	(1, "Electrónica Tomás SL"),
-    (2, "Finjo&French"),
-	(3, "Casanova y hermanos"),
-    (4, "FuchiMoji Corporation SA");
+insert into FABRICANTES (Nombre) values 
+	("Electrónica Tomás SL"),
+    ("Finjo&French"),
+	("Casanova y hermanos"),
+    ("FuchiMoji Corporation SA");
 
 insert into ARTICULOS values 
 	(12, "Tornillo plata", 0.01, 1),

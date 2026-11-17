@@ -30,8 +30,6 @@ insert into EMPLEADOS values
 	("33333333", "Lucía", "Guerra Paz", 77),
 	("32165498", "Antonio", "Oliver Truco", 14);
 
-drop database empleados_departamentos;
-
 # Christian Castillo Díaz
 insert into DEPARTAMENTOS values (11, "Calidad", 40000);
 
@@ -48,8 +46,9 @@ delete from EMPLEADOS where Departamento = 14;
 select * from EMPLEADOS;
 
 # Christian Castillo Díaz
-delete from EMPLEADOS where () <= 60000;
+delete from EMPLEADOS where Departamento in (select Codigo from DEPARTAMENTOS where Presupuesto > 60000);
 select * from EMPLEADOS;
 
 # Christian Castillo Díaz
-
+delete from EMPLEADOS;
+select * from EMPLEADOS;
