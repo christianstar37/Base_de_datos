@@ -72,7 +72,7 @@ update FABRICANTES set codigo = 10 where codigo = 1;
 select * from FABRICANTES;
 
 # Christian Castillo Díaz
-delete from ARTICULOS;
+truncate ARTICULOS;
 delete from FABRICANTES;
 
 select * from ARTICULOS;

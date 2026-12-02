@@ -32,13 +32,14 @@ insert into EMPLEADOS values
 
 # Christian Castillo Díaz
 insert into DEPARTAMENTOS values (11, "Calidad", 40000);
+insert into EMPLEADOS values ("89267109", "Esther", "Vázquez", 11);
 
 # Christian Castillo Díaz
 update DEPARTAMENTOS set Presupuesto = Presupuesto * 0.90;
 select * from DEPARTAMENTOS;
 
 # Christian Castillo Díaz
-update EMPLEADOS set Departamento = 14 where Departamento = 22;
+update EMPLEADOS set Departamento = 14 where Departamento = 77;
 select * from EMPLEADOS;
 
 # Christian Castillo Díaz
